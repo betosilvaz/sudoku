@@ -20,3 +20,7 @@ this notation is read like this:
 - (false): if this position is fullfiled in the board from the beginning
 
 each of these terms separated by space is a cell of the board
+
+## ALTERNATIVE LAUNCH - GUI VERSION
+
+the program also has a GUI version that can be found in the ui branch. To use it, you will need to compile the UIMain.java file instead of the Main.java file.
